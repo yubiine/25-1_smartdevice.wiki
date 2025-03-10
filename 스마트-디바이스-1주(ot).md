@@ -89,7 +89,60 @@ IoT(사물인터넷, Internet of Things)는 인터넷을 통해 다양한 기기
 * 실시간 데이터 처리 가능성 증가
 * 사용자 편의성 향상 및 자동화 기능 제공으로 효율성 증대
 
-## 단점
+## 단점, 한계
 * 보안 문제 발생 가능성
 * 네트워크 의존성
 * 초기 구축 비용 부담
+
+## 미래 전망
+* 5G 기반 IoT 확장
+* 스마트 시티와 연결
+* AI와 통합된 스마트디바이스
+
+# 스마트디바이스와 ESP32
+
+## ESP32란?
+ESP32는 Espressif Systems에서 개발한 강력한 **IoT용 SoC(System on Chip)**이다.
+ESP32 기반 제품은 크게 세 가지로 구분할 수 있다.
+
+1️⃣ ESP32 SoC (칩 자체)
+2️⃣ ESP32 모듈 (SoC + 주변 부품이 포함된 모듈)
+3️⃣ ESP32 개발 보드 (모듈을 탑재한 사용하기 편리한 보드)
+
+## ESP32 Soc
+ESP32 SoC는 단독으로 사용하기 어려우며, 전원 회로, 안테나, 플래시 메모리 등 추가 부품이 필요하다.
+따라서, 이를 포함한 ESP32 모듈이 일반적으로 사용된다.
+
+* 듀얼 코어 프로세서: Xtensa LX6 (최대 240MHz)
+* Wi-Fi 802.11 b/g/n + Bluetooth 4.2 (BLE 포함)
+* 저전력 설계 (Deep Sleep, Light Sleep 지원)
+* GPIO (최대 34개), ADC (12-bit, 18채널)
+* SPI, I2C, UART, PWM 등 다양한 인터페이스 지원
+
+## ESP32 모듈 (ESP32-WROOM-32 등)
+ESP32 모듈은 ESP32 SoC에 필요한 주변 회로(안테나, 플래시 메모리, 크리스털, 전원 조절기 등)를 포함한 형태로 제공된다.
+ESP32 모듈은 일반적으로 기기 내부에 탑재되며, 단독으로 개발하기 어렵다.
+그래서 개발자가 쉽게 사용할 수 있도록 "개발 보드" 형태로 출시된 제품이 있다.
+
+## ESP32 개발 보드
+ESP32 개발 보드는 ESP32 모듈을 탑재하고, 개발에 필요한 기능(USB-UART 변환기, 전원 조절기, GPIO 핀, 버튼 등)을 추가한 보드다.
+개발자가 쉽게 프로토타이핑할 수 있도록 설계되었다.
+<div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h3 class="heading-element" style="box-sizing: border-box; margin-top: var(--base-size-24); margin-bottom: var(--base-size-16); font-size: 1.25em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">주요 ESP32 개발 보드</strong></h3><a id="user-content--주요-esp32-개발-보드" class="anchor" aria-label="Permalink: ✅ 주요 ESP32 개발 보드" href="https://github.com/dhryu60/SmartDevice_2025-1/wiki/1%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-ESP32-SoC,-ESP32-%EB%AA%A8%EB%93%88,-ESP32-%EA%B0%9C%EB%B0%9C-%EB%B3%B4%EB%93%9C%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90#-%EC%A3%BC%EC%9A%94-esp32-%EA%B0%9C%EB%B0%9C-%EB%B3%B4%EB%93%9C" style="box-sizing: border-box; background-color: transparent; color: var(--fgColor-accent, var(--color-accent-fg)); text-decoration: underline; float: left; padding-right: var(--base-size-4); margin: auto; line-height: 1; position: absolute; top: 12.5px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: var(--borderRadius-medium); opacity: 0; justify-content: center; align-items: center; transform: translateY(-50%); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+개발 보드 | 내장 모듈 | 특징
+-- | -- | --
+ESP32 DEVKIT V1 | ESP32-WROOM-32 | 가장 많이 사용되는 표준 개발 보드
+NodeMCU ESP32 | ESP32-WROOM-32 | NodeMCU 펌웨어 지원, Lua 스크립트 가능
+ESP32-CAM | ESP32-WROVER | 카메라 모듈 지원, AIoT 프로젝트
+ESP32-S3-DevKitC | ESP32-S3-WROOM | 고성능 AI, 머신러닝 프로젝트
+LilyGO T-Display ESP32 | ESP32-WROOM-32 | 내장 OLED 디스플레이 포함
+
+
+
+
+
+
+
+
+
+
+
