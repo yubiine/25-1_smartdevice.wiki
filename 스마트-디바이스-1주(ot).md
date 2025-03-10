@@ -78,4 +78,4 @@ IoT의 구성 요소 (핵심 구조)
 
 
 
-![Image](https://raw.githubusercontent.com/user-attachments/assets/4048f347-054d-4fd2-ab15-0e70ba71d252)
+![Image](https://github.com/user-attachments/assets/4048f347-054d-4fd2-ab15-0e70ba71d252)
