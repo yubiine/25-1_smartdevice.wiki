@@ -127,22 +127,14 @@ ESP32 모듈은 일반적으로 기기 내부에 탑재되며, 단독으로 개�
 ## ESP32 개발 보드
 ESP32 개발 보드는 ESP32 모듈을 탑재하고, 개발에 필요한 기능(USB-UART 변환기, 전원 조절기, GPIO 핀, 버튼 등)을 추가한 보드다.
 개발자가 쉽게 프로토타이핑할 수 있도록 설계되었다.
-<div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h3 class="heading-element" style="box-sizing: border-box; margin-top: var(--base-size-24); margin-bottom: var(--base-size-16); font-size: 1.25em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">주요 ESP32 개발 보드</strong></h3><a id="user-content--주요-esp32-개발-보드" class="anchor" aria-label="Permalink: ✅ 주요 ESP32 개발 보드" href="https://github.com/dhryu60/SmartDevice_2025-1/wiki/1%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-ESP32-SoC,-ESP32-%EB%AA%A8%EB%93%88,-ESP32-%EA%B0%9C%EB%B0%9C-%EB%B3%B4%EB%93%9C%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90#-%EC%A3%BC%EC%9A%94-esp32-%EA%B0%9C%EB%B0%9C-%EB%B3%B4%EB%93%9C" style="box-sizing: border-box; background-color: transparent; color: var(--fgColor-accent, var(--color-accent-fg)); text-decoration: underline; float: left; padding-right: var(--base-size-4); margin: auto; line-height: 1; position: absolute; top: 12.5px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: var(--borderRadius-medium); opacity: 0; justify-content: center; align-items: center; transform: translateY(-50%); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-개발 보드 | 내장 모듈 | 특징
--- | -- | --
-ESP32 DEVKIT V1 | ESP32-WROOM-32 | 가장 많이 사용되는 표준 개발 보드
-NodeMCU ESP32 | ESP32-WROOM-32 | NodeMCU 펌웨어 지원, Lua 스크립트 가능
-ESP32-CAM | ESP32-WROVER | 카메라 모듈 지원, AIoT 프로젝트
-ESP32-S3-DevKitC | ESP32-S3-WROOM | 고성능 AI, 머신러닝 프로젝트
-LilyGO T-Display ESP32 | ESP32-WROOM-32 | 내장 OLED 디스플레이 포함
 
-
-
-
-
-
-
-
+|개발 보드|내장 모듈|특징|
+|------|---|---|
+|ESP32 DEVKIT V1|ESP32-WROOM-32|가장 많이 사용되는 표준 개발 코드|
+|NodeMCU ESP32|ESP32-WROOM-32|NodeMCU 펌웨어 지원, Lua스크립트 가능|
+|ESP32-CAM|ESP32-WROVER|카메라 모듈 지원, AIoT 프로젝트|
+|ESP32-S3-DevKitC|ESP32-S3-WROOM|고성능AI, 머신러닝 프로젝트|
+|LilyGO T-Display ESP32|ESP32-WROOM-32|내장 OLED 디스플레이 포함|
 
 
 
