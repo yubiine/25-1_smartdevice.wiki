@@ -64,4 +64,4 @@ IoT의 구성 요소
 
 
 
-https://github.com/yubiine/25-1_smartdevice/issues/1#issue-2905892862
+![Image](https://github.com/user-attachments/assets/4048f347-054d-4fd2-ab15-0e70ba71d252)
