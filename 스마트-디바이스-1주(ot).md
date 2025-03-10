@@ -147,3 +147,7 @@ ESP32 개발 보드는 ESP32 모듈을 탑재하고, 개발에 필요한 기능(
 적용 분야 | 전자 제품 제조사 | IoT 제품 개발 | 프로토타이핑, 학습
 예시 | ESP32 SoC | ESP32-WROOM-32, ESP32-WROVER | ESP32 DEVKIT V1, NodeMCU
 
+## 사용방안
+ESP32 SoC → ESP32의 핵심 칩 (단독 사용 어려움)
+ESP32 모듈 → SoC에 필요한 부품이 포함된 형태 (ESP32-WROOM-32 등)
+ESP32 개발 보드 → 쉽게 사용할 수 있도록 모듈을 탑재한 완성형 보드 (ESP32 DEVKIT V1, NodeMCU 등)
