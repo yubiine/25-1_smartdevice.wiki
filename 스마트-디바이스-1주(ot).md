@@ -136,5 +136,14 @@ ESP32 개발 보드는 ESP32 모듈을 탑재하고, 개발에 필요한 기능(
 |ESP32-S3-DevKitC|ESP32-S3-WROOM|고성능AI, 머신러닝 프로젝트|
 |LilyGO T-Display ESP32|ESP32-WROOM-32|내장 OLED 디스플레이 포함|
 
+## ESP32 SoC, 모듈, 개발 보드의 차이점
 
+
+
+구분 | ESP32 SoC | ESP32 모듈 | ESP32 개발 보드
+-- | -- | -- | --
+구성 | MCU 칩만 포함 | SoC + 플래시 메모리 + 안테나 등 | 모듈 + USB, 전원, GPIO 핀
+사용 방식 | 직접 회로 설계 필요 | PCB에 장착 필요 | 바로 사용 가능
+적용 분야 | 전자 제품 제조사 | IoT 제품 개발 | 프로토타이핑, 학습
+예시 | ESP32 SoC | ESP32-WROOM-32, ESP32-WROVER | ESP32 DEVKIT V1, NodeMCU
 
