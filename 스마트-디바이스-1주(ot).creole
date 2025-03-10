@@ -19,7 +19,7 @@
 * 스마트 TV(Smart TV): 인터넷 연결을 통해 스트리밍 서비스 및 애플리케이션 사용이 가능한 TV
 
 * 스마트 냉장고(Smart Refrigerator): 식품 관리, 온도 조절, 사용자 맞춤형 알림 기능을 제공하는 가전제품
-
+<img width="684" alt="Image" src="https://github.com/user-attachments/assets/fe98230f-1d1f-432f-a401-27b4053c76ae" />
 스마트 디바이스의 구성 요소
 
 1. 센서(Sensor): 환경 데이터를 수집하는 역할 (예: 온도 센서, 가속도 센서)
