@@ -13,4 +13,4 @@ IoT
  IoT의 정의
  IoT의 활용 사례
  IoT의 구성 요소
-
+![Image](https://github.com/user-attachments/assets/aaeb960b-71ed-4364-9c67-36f62795b60d)
