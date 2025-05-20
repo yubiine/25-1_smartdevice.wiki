@@ -509,16 +509,16 @@ void loop() {
 
 ## 📌실습 5 (Firebase 웹 앱 Hosting)
 
-[https://firebase.google.com/docs/cli?hl=ko](https://firebase.google.com/docs/cli?hl=ko) 접속
+* [https://firebase.google.com/docs/cli?hl=ko](https://firebase.google.com/docs/cli?hl=ko) 접속
 
-<img width="1265" alt="image" src="https://github.com/user-attachments/assets/3aebc089-05e3-4096-8bd7-bc88fdc63eb8" />
+* <img width="1265" alt="image" src="https://github.com/user-attachments/assets/3aebc089-05e3-4096-8bd7-bc88fdc63eb8" />
 
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/73f17600-5d9f-42a4-b70b-051c09bd7a58" />
+* <img width="567" alt="image" src="https://github.com/user-attachments/assets/73f17600-5d9f-42a4-b70b-051c09bd7a58" />
 
-<img width="570" alt="image" src="https://github.com/user-attachments/assets/8f79450d-bed5-4ed1-94a0-3688553c65fa" />
+* <img width="570" alt="image" src="https://github.com/user-attachments/assets/8f79450d-bed5-4ed1-94a0-3688553c65fa" />
 
-<img width="568" alt="image" src="https://github.com/user-attachments/assets/5daa32c6-301f-4a36-80ef-4769e98cb4e5" />
+* <img width="568" alt="image" src="https://github.com/user-attachments/assets/5daa32c6-301f-4a36-80ef-4769e98cb4e5" />
 
-<img width="560" alt="image" src="https://github.com/user-attachments/assets/69ae292d-5195-4834-9932-7729d818274b" />
+* <img width="560" alt="image" src="https://github.com/user-attachments/assets/69ae292d-5195-4834-9932-7729d818274b" />
 
-<img width="1112" alt="image" src="https://github.com/user-attachments/assets/516a6b58-f979-4a2a-9f8d-df0107f3f192" />
+* <img width="1112" alt="image" src="https://github.com/user-attachments/assets/516a6b58-f979-4a2a-9f8d-df0107f3f192" />
