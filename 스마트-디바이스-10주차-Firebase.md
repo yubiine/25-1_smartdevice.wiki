@@ -179,6 +179,11 @@ void loop() {
 
 ```
 
+https://github.com/user-attachments/assets/d4c30474-42ec-4c13-9414-066c5b748adc
+
+
+
+
 ## 📌실습 2 (빛 감지 센서값 읽기)
 <img width="1074" alt="image" src="https://github.com/user-attachments/assets/f758df00-cd72-4895-92ab-37fc5b29a37c" />
 
@@ -200,6 +205,10 @@ void loop() {
   delay(500);
 }
 ```
+
+https://github.com/user-attachments/assets/3ddfb8d7-bb2c-45e0-a804-21242b8e2af3
+
+
 
 ## 📌실습 3 (빛 감지 센서 값 수집 및 로깅)
 
