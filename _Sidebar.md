@@ -39,5 +39,6 @@
 
 > 실습 결과
 
+<img width="656" alt="image" src="https://github.com/user-attachments/assets/04e74dbe-f28a-4e4a-ac83-50973f252cd7" />
 
 <img width="278" alt="image" src="https://github.com/user-attachments/assets/406eb1f4-90ee-40f9-80b5-9013ce8ad7ab" />
